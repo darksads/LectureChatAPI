@@ -1,0 +1,8 @@
+C:\Users\Honor\Desktop\LectorFinalV\LectureChatApi\obj\Debug\net8.0\LectureChatApi.csproj.AssemblyReference.cache
+C:\Users\Honor\Desktop\LectorFinalV\LectureChatApi\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\Honor\Desktop\LectorFinalV\LectureChatApi\obj\Debug\net8.0\LectureChatApi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Honor\Desktop\LectorFinalV\LectureChatApi\obj\Debug\net8.0\LectureChatApi.AssemblyInfoInputs.cache
+C:\Users\Honor\Desktop\LectorFinalV\LectureChatApi\obj\Debug\net8.0\LectureChatApi.AssemblyInfo.cs
+C:\Users\Honor\Desktop\LectorFinalV\LectureChatApi\obj\Debug\net8.0\LectureChatApi.csproj.CoreCompileInputs.cache
+C:\Users\Honor\Desktop\LectorFinalV\LectureChatApi\obj\Debug\net8.0\LectureChatApi.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Honor\Desktop\LectorFinalV\LectureChatApi\obj\Debug\net8.0\LectureChatApi.MvcApplicationPartsAssemblyInfo.cache
